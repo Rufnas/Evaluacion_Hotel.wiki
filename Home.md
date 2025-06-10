@@ -4,7 +4,7 @@ Bienvenido a la Wiki del proyecto **Hotel Richi**, una aplicación web desarroll
 
 ## 📌 **Descripción General**  
 Este proyecto consiste en una página web dinámica, donde los usuarios pueden:  
-✅ Explorar los **servicios** ofrecidos (Traslados,Buffet 24 horas, Spa y diferentes instalaciones).  
+✅ Explorar los **servicios** ofrecidos (Traslados, Buffet 24 horas, Spa y diferentes instalaciones).  
 ✅ Ver las **habitaciones disponibles**, con detalles como precios, numero de camas y metros.  
 ✅ Navegar de manera intuitiva entre las diferentes secciones mediante un menu.  
 
