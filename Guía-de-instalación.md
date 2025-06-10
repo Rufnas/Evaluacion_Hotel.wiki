@@ -42,7 +42,7 @@ El proyecto incluye un script SQL (`/database/hotel_db.sql`) para crear las tabl
 #### **Configurar Conexión en el Proyecto**  
 - Asegúrate de que el archivo I_Constantes tiene los datos correctos de la Base de datos. Por Ejemplo:
   ```
-        String BD = "jsp_hotel_richi";
+String BD = "jsp_hotel_richi";
 	String DRIVER = "com.mysql.cj.jdbc.Driver";
 	String CONEXION = "jdbc:mysql://localhost:3306/"+BD;
 	String USUARIO = "root";
