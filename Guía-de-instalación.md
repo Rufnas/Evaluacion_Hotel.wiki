@@ -3,7 +3,7 @@
 ## 🛠 **Requisitos Previos**  
 Antes de ejecutar el proyecto, asegúrate de tener instalado:  
 - **Java JDK 8+** ([Descargar aquí](https://www.oracle.com/java/technologies/javase-downloads.html))  
-- **Apache Tomcat 9.x+** ([Descargar aquí](https://tomcat.apache.org/download-90.cgi))  
+- **Apache Tomcat 10.1+** ([Descargar aquí](https://tomcat.apache.org/download-10.cgi))  
 - **Eclipse IDE for Enterprise Java Developers** ([Descargar aquí](https://www.eclipse.org/downloads/packages/))  
 - **MySQL (u otro gestor de bases de datos)** ([MySQL Community Server](https://dev.mysql.com/downloads/mysql/))  
 
@@ -23,7 +23,7 @@ Antes de ejecutar el proyecto, asegúrate de tener instalado:
 ---
 
 ### **2. Configurar la Base de Datos**  
-El proyecto incluye un script SQL (`/database/hotel_db.sql`) para crear las tablas necesarias.  
+El proyecto incluye un script SQL (`/SQL/HotelRichi.sql`) para crear las tablas necesarias.  
 
 #### **Pasos para MySQL:**  
 1. Ejecuta MySQL (o tu gestor de bases de datos).  
@@ -42,7 +42,7 @@ El proyecto incluye un script SQL (`/database/hotel_db.sql`) para crear las tabl
 #### **Configurar Conexión en el Proyecto**  
 - Asegúrate de que el archivo I_Constantes tiene los datos correctos de la Base de datos. Por Ejemplo:
   ```
-String BD = "jsp_hotel_richi";
+	String BD = "jsp_hotel_richi";
 	String DRIVER = "com.mysql.cj.jdbc.Driver";
 	String CONEXION = "jdbc:mysql://localhost:3306/"+BD;
 	String USUARIO = "root";
