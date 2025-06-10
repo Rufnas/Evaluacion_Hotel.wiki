@@ -29,14 +29,14 @@ El proyecto incluye un script SQL (`/SQL/HotelRichi.sql`) para crear las tablas 
 1. Ejecuta MySQL (o tu gestor de bases de datos).  
 2. Crea una base de datos:  
    ```sql
-   CREATE DATABASE hotel_db;
-   USE hotel_db;
+   CREATE DATABASE jsp_hotel_richi;
+   USE jsp_hotel_richi;
    ```  
 3. Importa el script SQL:  
    - Método 1: Ejecútalo directamente en tu cliente MySQL (como MySQL Workbench).  
    - Método 2: Usa la línea de comandos:  
      ```bash
-     mysql -u [usuario] -p hotel_db < /ruta/hotel_db.sql
+     mysql -u [usuario] -p jsp_hotel_richi < /ruta/jsp_hotel_richi.sql
      ```  
 
 #### **Configurar Conexión en el Proyecto**  
@@ -48,7 +48,6 @@ El proyecto incluye un script SQL (`/SQL/HotelRichi.sql`) para crear las tablas 
 	String USUARIO = "root";
 	String PASS = "1234";
   ```  
-- Si usas otro gestor (PostgreSQL, Oracle), modifica el *JDBC driver* en `/WEB-INF/lib/`.  
 
 ---
 
