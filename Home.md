@@ -13,7 +13,7 @@ Este proyecto consiste en una página web dinámica, donde los usuarios pueden:
 - **Backend**: Java EE, JSP (JavaServer Pages).  
 - **Servidor**: Apache Tomcat.  
 
-## 🚀 **Tabla de Contenido de la Wiki**  
+## **Tabla de Contenido de la Wiki**  
 1. **Configuración del Proyecto** → Cómo instalar y desplegar la aplicación.
 
 ## 🔗 **Enlaces Útiles**  
