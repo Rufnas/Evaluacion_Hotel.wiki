@@ -5,7 +5,7 @@ Antes de ejecutar el proyecto, asegúrate de tener instalado:
 - **Java JDK 8+** ([Descargar aquí](https://www.oracle.com/java/technologies/javase-downloads.html))  
 - **Apache Tomcat 10.1+** ([Descargar aquí](https://tomcat.apache.org/download-10.cgi))  
 - **Eclipse IDE for Enterprise Java Developers** ([Descargar aquí](https://www.eclipse.org/downloads/packages/))  
-- **MySQL (u otro gestor de bases de datos)** ([MySQL Community Server](https://dev.mysql.com/downloads/mysql/))  
+- **MySQL Workbench** ([MySQL Workbench](https://dev.mysql.com/downloads/workbench/))  
 
 ---
 
